@@ -6,10 +6,7 @@ Tabernair develops building-integrated photovoltaic (BIPV) ventilated rainscreen
 
 ## Education
 
-- PhD, Bioengineering and Biomedical Engineering, University of California, Los Angeles (UCLA)
-- MSc with Distinction, King's College London
-- BEng, First-Class Honours, King's College London
-- Bachelor's, Nanyang Technological University (NTU)
+PhD (UCLA), MSc with Distinction and BEng First-Class Honours (King's College London), and Bachelor's (Nanyang Technological University, NTU).
 
 ## Company details
 
@@ -18,10 +15,17 @@ Tabernair develops building-integrated photovoltaic (BIPV) ventilated rainscreen
 
 ## Open research (Zenodo)
 
+- Concept DOI (all versions): [10.5281/zenodo.25571741](https://doi.org/10.5281/zenodo.25571741)
 - [TABERNAIR-SPEC-2026 v1.1: Open BIPV Facade Tender Standard](https://doi.org/10.5281/zenodo.25580951)
-- [The Open European BIPV Failure and Replacement Index (2026 Edition)](https://doi.org/10.5281/zenodo.25574567)
 - [Buoyancy-Driven Flame Spread and Fire-Barrier Staging in Ventilated Rainscreen Photovoltaic Facades](https://doi.org/10.5281/zenodo.25533252)
-- [VHF-ThermoFire-Bench v1.0: Open Nondimensional Verification Benchmark](https://doi.org/10.5281/zenodo.25531439)
+
+Latest published versions (24 December 2026):
+
+- [The Open European BIPV Failure and Replacement Index (2026 Edition)](https://doi.org/10.5281/zenodo.25583916)
+- [VHF-ThermoFire-Bench v1.0: Open Nondimensional Verification Benchmark for Rear-Ventilated Rainscreen Photovoltaic (VHF) Facade Buoyancy, Stack Cooling, and Fire-Barrier Staging](https://doi.org/10.5281/zenodo.25583928)
+- [VHF-Tandem-Vertical-Bench v1.0: Coupled Spectral, Opto-Thermal, and Reverse-Bias Verification Model for 2T vs 4T Perovskite Tandem Ventilated Facades](https://doi.org/10.5281/zenodo.25583940)
+- [VHF-BIPV-Ignition-Bench v1.0: Coupled Transient 1D Finite-Volume Conduction, Arrhenius Pyrolysis, and External Facade Plume Ignition Solver for Glass-Glass BIPV](https://doi.org/10.5281/zenodo.25583950)
+- [VHF-EPBD-Energy-Balance-Bench v1.0: Deterministic Hourly Whole-Year Coupled Building-Envelope Energy Balance Solver for Ventilated BIPV Facades Under EU EPBD 2024](https://doi.org/10.5281/zenodo.25583954)
 
 All records report pre-test theoretical, nondimensional or computational research and do not substitute for accredited physical laboratory testing.
 
