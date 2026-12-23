@@ -4,6 +4,14 @@ Founder and Managing Director, Tabernair UG (haftungsbeschränkt), Erlangen, Ger
 
 Tabernair develops building-integrated photovoltaic (BIPV) ventilated rainscreen facade systems (DIN 18516-1 VHF) with replaceable PV bays. Status: modelled, analytical pre-test phase; accredited third-party laboratory testing is planned at ift Rosenheim / Fraunhofer IEE. No full-scale physical facade system has been built or fire-tested by Tabernair yet, and no test results or certification are claimed.
 
+## Career
+
+- 2013 - Present: Director, Engineering & Operations Group, Singapore (facade systems, building-materials integration, glass systems, PV-ready substrates and building-envelope interfaces)
+- Jun 2026 - Present: Founder & Director, TABERNAIR PTE LTD, UK Company No. 17307134, England and Wales
+- Jul 2026 - Present: Founder & Managing Director (Geschäftsführer), Tabernair UG (haftungsbeschränkt), Erlangen, Germany, Amtsgericht Fürth HRB 22821
+
+Verification & Trust Ledger (career provenance, statutory registries, Zenodo DOIs and artifact hashes): https://tabernair.pages.dev/verify/
+
 ## Education
 
 PhD (UCLA), MSc with Distinction and BEng First-Class Honours (King's College London), and Bachelor's (Nanyang Technological University, NTU).
@@ -36,6 +44,7 @@ Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via a [30-min
 ## Links
 
 - Website: https://www.tabernair.com
+- Verification & Trust Ledger: https://tabernair.pages.dev/verify/
 - Publications: https://www.tabernair.com/publications
 - LinkedIn profile: https://www.linkedin.com/in/dr-martin-stephen-19b4a045/
 - Tabernair on LinkedIn: https://www.linkedin.com/company/tabernair/
