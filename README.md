@@ -10,11 +10,11 @@ Tabernair develops building-integrated photovoltaic (BIPV) ventilated rainscreen
 - Jun 2026 - Present: Founder & Director, TABERNAIR PTE LTD, UK Company No. 17307134, England and Wales
 - Jul 2026 - Present: Founder & Managing Director (Geschäftsführer), Tabernair UG (haftungsbeschränkt), Erlangen, Germany, Amtsgericht Fürth HRB 22821
 
-Verification & Trust Ledger (career provenance, statutory registries, Zenodo DOIs and artifact hashes): https://tabernair.pages.dev/verify/
+Verification & Trust Ledger (career provenance, statutory registries, Zenodo DOIs and artifact hashes): https://www.tabernair.com/verify
 
 ## Education
 
-PhD (UCLA), MSc with Distinction and BEng First-Class Honours (King's College London), and Bachelor's (Nanyang Technological University, NTU).
+PhD (UCLA), MEng with Distinction and BEng First-Class Honours (King's College London), and Bachelor's (Nanyang Technological University, NTU).
 
 ## Company details
 
@@ -44,7 +44,7 @@ Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request via a [30-min
 ## Links
 
 - Website: https://www.tabernair.com
-- Verification & Trust Ledger: https://tabernair.pages.dev/verify/
+- Verification & Trust Ledger: https://www.tabernair.com/verify
 - Publications: https://www.tabernair.com/publications
 - LinkedIn profile: https://www.linkedin.com/in/dr-martin-stephen-19b4a045/
 - Tabernair on LinkedIn: https://www.linkedin.com/company/tabernair/
