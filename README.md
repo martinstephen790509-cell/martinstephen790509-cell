@@ -6,7 +6,7 @@ Tabernair develops building-integrated photovoltaic (BIPV) ventilated rainscreen
 
 ## Career
 
-- 2013 - Present: Director, Engineering & Operations Group, Singapore (facade systems, building-materials integration, glass systems, PV-ready substrates and building-envelope interfaces)
+- 2013 to 2022: Director, Engineering & Operations Group, Singapore (facade systems, building-materials integration, glass systems, PV-ready substrates and building-envelope interfaces)
 - Jun 2026 - Present: Founder & Director, TABERNAIR PTE LTD, UK Company No. 17307134, England and Wales
 - Jul 2026 - Present: Founder & Managing Director (Geschäftsführer), Tabernair UG (haftungsbeschränkt), Erlangen, Germany, Amtsgericht Fürth HRB 22821
 
@@ -14,7 +14,7 @@ Verification & Trust Ledger (career provenance, statutory registries, Zenodo DOI
 
 ## Education
 
-PhD (UCLA), MEng with Distinction and BEng First-Class Honours (King's College London), and Bachelor's (Nanyang Technological University, NTU).
+PhD in Bioengineering, UCLA Samueli School of Engineering; MEng (Distinction), King's College London; BEng First-Class Honours, King's College London; Bachelor's, NTU
 
 ## Company details
 
